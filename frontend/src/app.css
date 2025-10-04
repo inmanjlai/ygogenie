@@ -1,0 +1,35 @@
+::selection {
+    background: var(--accent-color);
+    color: var(--background-primary-color);
+}
+
+:root {
+    --accent-color: #68c76b;
+    --background-primary-color: #1a1a1a;
+    --background-secondary-color: #2a2a2a;
+    --text-color: #ffffff;
+    --text-secondary-color: #cccccc;;
+    --border-radius: 5px;
+    --border-color: #444444;
+    --button-text-color: #1a1a1a;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-primary-color);
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+input {
+    background-color: var(--background-secondary-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 0.5rem 1rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
